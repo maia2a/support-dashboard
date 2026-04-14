@@ -1,0 +1,23 @@
+# ─── Python / Backend ───────────────────────
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.env.*
+
+# ─── Node / Frontend ────────────────────────
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# ─── Vite ───────────────────────────────────
+frontend/.vite/
+
+# ─── Editores ───────────────────────────────
+.DS_Store
+.vscode/
+.idea/
+*.swp
